@@ -1,0 +1,1 @@
+<center><img src="images/SMVFlowForBrazilClients.png" alt="Silent Mobile Verification flow for Brazil clients"></center>

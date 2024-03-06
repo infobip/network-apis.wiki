@@ -1,0 +1,1 @@
+<center><img src="images/SMVFlow.png" alt="Silent Mobile Verification flow"></center>
