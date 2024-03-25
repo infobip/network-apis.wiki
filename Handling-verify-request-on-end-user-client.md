@@ -1,4 +1,4 @@
-Technologies used for the demonstration of end-user client implementation: [Flutter](https://flutter.dev/), [Kotlin](https://kotlinlang.org/), [Swift](https://developer.apple.com/swift/), [Dart](https://dart.dev/).
+Technologies used for the demonstration of end-user client implementation: [Flutter](https://flutter.dev/), [Kotlin](https://kotlinlang.org/), [Dart](https://dart.dev/).
 
 In order to successfully use the Silent Mobile Verification, the end-user client should be able to:
 1. [Switch the device to cellular network](#switching-mobile-device-to-cellular-network)
@@ -27,21 +27,6 @@ Switching the device to a cellular network on Android is done by utilizing the [
 The described process can be found [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager#L19).
 
 In order to stop forcing the cellular network and make the client use the system's default network pass `null` to the `ConnectivityManager` `bindProcessToNetwork` method as it is done [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager#L36).
-
-### iOS implementation
-
-Switching the device to cellular network on iOS is done by wrapping the request with [NWConnection](https://developer.apple.com/documentation/network/nwconnection) the following way:
-
-1. Create a cellular connection by defining the `NWConnection` object to use the following parameter values:
- * `requiredInterfaceType = .cellular` - defining that the connection should prefer the cellular interface
- * `prohibitExpensivePaths = false` - defining that the connection should not avoid expensive network paths (typically cellular networks)
- * `prohibitedInterfaceTypes = [.wifi]` - defining that the connection is prohibited from using the Wi-Fi interface
-2. Define the `stateUpdateHandler` on the cellular connection, which will trigger on every cellular connection state change. This way, the handler guarantees that the connection stays healthy up to the actual HTTP request.
-3. Create raw HTTP request string which will be wrapped and used by `NWConnection` object previously created.
-4. Check cellular network availability by running `NWPathMonitor` `pathUpdateHandler`.
-5. Send the request using the cellular connection (`NWConnection` object).
-
-The described process can be found [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/ios/Runner/HttpClient.swift#L17).
 
 ## Initiate the request and follow redirects
 
