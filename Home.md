@@ -3,7 +3,7 @@
 This is a [Silent mobile verification](https://www.infobip.com/docs/mobile-identity/services/#silent) implementation demonstration meant to ease client integration process.
 
 ## Getting started guides
-* [Quick start guide](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo#quick-start-guide)
+* [Quick start guide](https://github.com/infobip/infobip-silent-mobile-verification-demo#quick-start-guide)
 * [Official API documentation](https://www.infobip.com/docs/api/connectivity/mobile-identity/silent-mobile-verification)
 
 ## Implementation details

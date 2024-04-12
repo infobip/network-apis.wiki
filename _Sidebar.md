@@ -1,5 +1,5 @@
 ## General
-* [Quick start guide](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo#quick-start-guide)
+* [Quick start guide](https://github.com/infobip/infobip-silent-mobile-verification-demo#quick-start-guide)
 
 ## Implementation details
 * [Handling verify request on end user client](Handling-verify-request-on-end-user-client)

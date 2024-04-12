@@ -1,1 +1,1 @@
-If you have any questions or suggestions, feel free to send an email to support@infobip.com or create an <a href="https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/issues" target="_blank">issue</a>.
+If you have any questions or suggestions, feel free to send an email to support@infobip.com or create an <a href="https://github.com/infobip/infobip-silent-mobile-verification-demo/issues" target="_blank">issue</a>.

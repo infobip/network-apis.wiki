@@ -1,7 +1,7 @@
 Technologies used for the demonstration of end-user client implementation: [Flutter](https://flutter.dev/), [Kotlin](https://kotlinlang.org/), [Dart](https://dart.dev/).
 
 In order to successfully use the Silent Mobile Verification, the end-user client should be able to:
-1. [Switch the device to cellular network](#switching-mobile-device-to-cellular-network)
+1. [Switch the device to cellular network](#switch-the-device-to-a-cellular-network)
 2. [Initiate the request and follow redirects](#initiate-the-request-and-follow-redirects)
 3. [Polling the result](#polling-the-result)
 
@@ -24,9 +24,9 @@ Switching the device to a cellular network on Android is done by utilizing the [
 3. Build a `NetworkRequest` with `TRANSPORT_CELLULAR` transport type (the device should use a cellular network) and `NET_CAPABILITY_INTERNET` (the network should be able to access the internet).
 4. Request a network matching the specifications in `NetworkRequest` and result handling specified by `NetworkCallback` over the `ConnectivityManager` `requestNetwork` method.
 
-The described process can be found [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager#L19).
+The described process can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager#L19).
 
-In order to stop forcing the cellular network and make the client use the system's default network pass `null` to the `ConnectivityManager` `bindProcessToNetwork` method as it is done [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager#L36).
+In order to stop forcing the cellular network and make the client use the system's default network pass `null` to the `ConnectivityManager` `bindProcessToNetwork` method as it is done [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager#L36).
 
 ## Initiate the request and follow redirects
 
@@ -34,7 +34,7 @@ In order to stop forcing the cellular network and make the client use the system
 
 The initial request (`/verify` endpoint) is a simple HTTP request containing the MSISDN that should be verified. It should return a HTTP response with the body JSON object containing the request token (the request token is required to start polling the result, see [Polling the result](#Polling-the-result)) and optionally the redirect URL.
 
-If the redirect URL was provided, make a GET request to that URL. On URL redirection, most of the HTTP client libraries should automatically fill the required headers and follow the redirects (see [API flow diagram](#API-flow-diagram)) out of the box, but in this demonstration it is shown how to do it manually. It can be found [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/lib/api/http_verify_client_android.dart#L83). In pseudo code, this reads - if the given response HTTP status is one of the redirect codes, make a request to the URL stored in the given response's location header, making it accept json content, and filling the cookie header with the cookie header values from the given response; repeat everything with the new response until the response is not a redirect.
+If the redirect URL was provided, make a GET request to that URL. On URL redirection, most of the HTTP client libraries should automatically fill the required headers and follow the redirects (see [API flow diagram](#API-flow-diagram)) out of the box, but in this demonstration it is shown how to do it manually. It can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/lib/api/http_verify_client_android.dart#L83). In pseudo code, this reads - if the given response HTTP status is one of the redirect codes, make a request to the URL stored in the given response's location header, making it accept json content, and filling the cookie header with the cookie header values from the given response; repeat everything with the new response until the response is not a redirect.
 
 If the `returnUrl` was specified in the initial verify request from enterprise backend, the final redirect will be toward the `returnUrl` URL. If not, the final redirect will go toward Infobip, responding with a JSON body structure defined as:
 
@@ -51,12 +51,12 @@ Error object JSON body structure defined as:
 | `name` | string | Yes | Error code name (see [the official documentation of Infobip error codes](https://www.infobip.com/docs/essentials/response-status-and-error-codes/#error-codes)). |
 | `description`     | string | Yes | Information about occurred error. |
 
-The described process can be found [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/lib/api/cellular_http_verify_client.dart#4).
+The described process can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/lib/api/cellular_http_verify_client.dart#4).
 
 ## Polling the result
 
 After the verify request and the redirects are completed, the end-user client is ready to start polling the result. Note that the following request does not need to be made over a cellular network.
 
-Here, the end-user client simply checks whether the result has arrived to the enterprise backend by sending a request to `/verify/result/{token}` every `AppConfiguration.pollingRetryIntervalSeconds` seconds. The described process can be found [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/lib/api/http_verify_client_android.dart#L102). In pseudocode, this reads - for `AppConfiguration.pollingRetryLimit` times, with `AppConfiguration.pollingRetryIntervalSeconds` seconds delay between requests, fetch a result from `/verify/result/{token}` endpoint; if the result is successfully fetched (that's indicated with a HTTP status 200 OK) at any time, return the result.
+Here, the end-user client simply checks whether the result has arrived to the enterprise backend by sending a request to `/verify/result/{token}` every `AppConfiguration.pollingRetryIntervalSeconds` seconds. The described process can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/lib/api/http_verify_client_android.dart#L102). In pseudocode, this reads - for `AppConfiguration.pollingRetryLimit` times, with `AppConfiguration.pollingRetryIntervalSeconds` seconds delay between requests, fetch a result from `/verify/result/{token}` endpoint; if the result is successfully fetched (that's indicated with a HTTP status 200 OK) at any time, return the result.
 
-The described process can be found [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-client/lib/api/cellular_http_verify_client.dart#4).
+The described process can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/lib/api/cellular_http_verify_client.dart#4).
