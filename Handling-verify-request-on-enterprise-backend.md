@@ -10,7 +10,7 @@ In order to successfully use the Silent Mobile Verification, the backend service
 Defining a Spring endpoint to receive a `HttpServletRequest` object as a parameter will provide sufficient HTTP request information for the current request.
 
 Depending on whether there is a proxy between the end-user client and the backend service communication:
-* with proxy: use `X-Forwarded-For` and `X-Forwarded-Port` header values to resolve the IP address of the end user client as it is done [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-backend/src/main/kotlin/utils/IpAddress.kt#L16). When using proxies in HTTP communication, it is expected that the service forwarding the request fills these headers.
+* with proxy: use `X-Forwarded-For` and `X-Forwarded-Port` header values to resolve the IP address of the end user client as it is done [here](https://github.com/infobip/mobile-identity-silent-mobile-verification-demo/blob/master/demo-backend/src/main/kotlin/org/infobip/mip/utils/IpAddress.kt#L16). When using proxies in HTTP communication, it is expected that the service forwarding the request fills these headers.
 * without proxy: the `remoteAddr` and `remotePort` properties of the `HttpServletRequest` object represent the IP address of the end user client, no further resolving needed
 
 ## Send the verify request to Infobip and handle the callback
