@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" data-diagram-type="SEQUENCE"
+     style="width:1326px;height:1752px;background:#FFFFFF;" width="1326px" height="1752px" viewBox="0 0 1326 1752" zoomAndPan="magnify"
+     preserveAspectRatio="none" contentStyleType="text/css"><?plantuml 1.2026.8?>
+    <defs/>
+    <g font-family="sans-serif">
+        <g>
+            <title>Mobile Device</title>
+            <rect x="145.637" y="41.488" width="8" height="1668.223" fill="#000" fill-opacity="0"/>
+            <line x1="149.137" y1="41.488" x2="149.137" y2="1709.711" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <g>
+            <title>Enterprise</title>
+            <rect x="459.325" y="41.488" width="8" height="1668.223" fill="#000" fill-opacity="0"/>
+            <line x1="462.825" y1="41.488" x2="462.825" y2="1709.711" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <g>
+            <title>Infobip</title>
+            <rect x="911.392" y="41.488" width="8" height="1668.223" fill="#000" fill-opacity="0"/>
+            <line x1="914.892" y1="41.488" x2="914.892" y2="1709.711" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <g>
+            <title>MNO</title>
+            <rect x="1117.747" y="41.488" width="8" height="1668.223" fill="#000" fill-opacity="0"/>
+            <line x1="1121.247" y1="41.488" x2="1121.247" y2="1709.711" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <rect x="94.965" y="10" width="108.343" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/>
+        <text x="101.965" y="30.535" fill="#000" font-size="14" textLength="94.343">Mobile Device</text>
+        <rect x="421.542" y="10" width="82.564" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/>
+        <text x="428.542" y="30.535" fill="#000" font-size="14" textLength="68.564">Enterprise</text>
+        <rect x="883.822" y="10" width="62.139" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/>
+        <text x="890.822" y="30.535" fill="#000" font-size="14" textLength="48.139">Infobip</text>
+        <rect x="1097.608" y="10" width="47.277" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/>
+        <text x="1104.608" y="30.535" fill="#000" font-size="14" textLength="33.277">MNO</text>
+        <rect x="94.965" y="1709.711" width="108.343" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="101.965" y="1730.246" fill="#000" font-size="14" textLength="94.343">Mobile Device</text>
+        <rect x="421.542" y="1709.711" width="82.564" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="428.542" y="1730.246" fill="#000" font-size="14" textLength="68.564">Enterprise</text>
+        <rect x="883.822" y="1709.711" width="62.139" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="890.822" y="1730.246" fill="#000" font-size="14" textLength="48.139">Infobip</text>
+        <rect x="1097.608" y="1709.711" width="47.277" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="1104.608" y="1730.246" fill="#000" font-size="14" textLength="33.277">MNO</text>
+        <polygon points="450.825,66.799,460.825,70.799,450.825,74.799,454.825,70.799" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="149.137" y1="70.799" x2="456.825" y2="70.799" style="stroke:#181818;stroke-width:1;"/>
+        <text x="156.137" y="66.057" fill="#000" font-size="13" textLength="122.097">1. Authorize device</text>
+        <path d="M106.41,83.799 L106.41,138.799 L505.41,138.799 L505.41,93.799 L495.41,83.799 L106.41,83.799"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M495.41,83.799 L495.41,93.799 L505.41,93.799 L495.41,83.799" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <text x="189.381" y="101.367" fill="#000" font-size="13" textLength="24.661">GET</text>
+        <text x="189.381" y="116.678" fill="#000" font-size="13">@</text>
+        <text x="189.381" y="131.988" fill="#000" font-size="13" textLength="224.199">https://enterprise.com/authorize...</text>
+        <polygon points="902.892,162.041,912.892,166.041,902.892,170.041,906.892,166.041" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="462.825" y1="166.041" x2="908.892" y2="166.041" style="stroke:#181818;stroke-width:1;"/>
+        <text x="469.825" y="161.299" fill="#000" font-size="13" textLength="211.936">2. Generate Infobip Access Token</text>
+        <path d="M431.649,179.041 L431.649,326.041 L945.649,326.041 L945.649,189.041 L935.649,179.041 L431.649,179.041"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M935.649,179.041 L935.649,189.041 L945.649,189.041 L935.649,179.041" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="526.324" y="196.609" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="526.324" y="211.92" fill="#000" font-size="13">@</text>
+        <text x="526.324" y="227.23" fill="#000" font-size="13" textLength="292.995">https://api.infobip.com/auth/1/oauth2/token</text>
+        <text x="526.324" y="242.541" fill="#000" font-size="13"> </text>
+        <text x="526.324" y="257.852" fill="#000" font-size="13">{</text>
+        <text x="542.777" y="273.162" fill="#000" font-size="13" textLength="225.424">"client_id": "IB_enterprise_client_id",</text>
+        <text x="542.777" y="288.473" fill="#000" font-size="13" textLength="299.616">"client_secret": "IB_enterprise_client_password",
+        </text>
+        <text x="542.777" y="303.783" fill="#000" font-size="13" textLength="204.509">"grant_type": "client_credentials"</text>
+        <text x="526.324" y="319.094" fill="#000" font-size="13">}</text>
+        <polygon points="473.825,349.146,463.825,353.146,473.825,357.146,469.825,353.146" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="467.825" y1="353.146" x2="913.892" y2="353.146" style="stroke:#181818;stroke-width:1;"/>
+        <text x="479.825" y="348.404" fill="#000" font-size="13" textLength="101.017">3. Infobip token</text>
+        <path d="M545.394,366.146 L545.394,437.146 L831.394,437.146 L831.394,376.146 L821.394,366.146 L545.394,366.146"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M821.394,366.146 L821.394,376.146 L831.394,376.146 L821.394,366.146" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="551.394" y="383.715" fill="#000" font-size="13">{</text>
+        <text x="567.847" y="399.025" fill="#000" font-size="13" textLength="249.476">"access_token": "infobip_access_token",</text>
+        <text x="567.847" y="414.336" fill="#000" font-size="13" textLength="115.489">"expires_in": 3600</text>
+        <text x="551.394" y="429.646" fill="#000" font-size="13">}</text>
+        <polygon points="902.892,459.699,912.892,463.699,902.892,467.699,906.892,463.699" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="462.825" y1="463.699" x2="908.892" y2="463.699" style="stroke:#181818;stroke-width:1;"/>
+        <text x="469.825" y="458.957" fill="#000" font-size="13" textLength="229.258">4. Verify phone number with Infobip</text>
+        <path d="M431.649,476.699 L431.649,669.699 L945.649,669.699 L945.649,486.699 L935.649,476.699 L431.649,476.699"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M935.649,476.699 L935.649,486.699 L945.649,486.699 L935.649,476.699" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="452.002" y="494.268" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="452.002" y="509.578" fill="#000" font-size="13">@</text>
+        <text x="452.002" y="524.889" fill="#000" font-size="13" textLength="305.291">https://api.infobip.com/mi/verification/1/verify
+        </text>
+        <text x="452.002" y="540.199" fill="#000" font-size="13"> </text>
+        <text x="452.002" y="555.51" fill="#000" font-size="13" textLength="282.629">Authorization: "Bearer infobip_access_token"</text>
+        <text x="452.002" y="570.82" fill="#000" font-size="13"> </text>
+        <text x="452.002" y="586.131" fill="#000" font-size="13">{</text>
+        <text x="468.455" y="601.441" fill="#000" font-size="13" textLength="147.304">"consentGranted": true,</text>
+        <text x="468.455" y="616.752" fill="#000" font-size="13" textLength="206.178">"phoneNumber": "+123456789",</text>
+        <text x="468.455" y="632.063" fill="#000" font-size="13" textLength="448.259">"callbackUrl":
+            "https://enterprise.com/my-callback-webook/my-path",
+        </text>
+        <text x="468.455" y="647.373" fill="#000" font-size="13" textLength="349.61">"returnUrl": "https://enterprise.com/my-site/my-shop"
+        </text>
+        <text x="452.002" y="662.684" fill="#000" font-size="13">}</text>
+        <polygon points="473.825,692.736,463.825,696.736,473.825,700.736,469.825,696.736" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="467.825" y1="696.736" x2="913.892" y2="696.736" style="stroke:#181818;stroke-width:1;"/>
+        <text x="479.825" y="691.994" fill="#000" font-size="13" textLength="164.277">5. MNO authorization URL</text>
+        <path d="M66.869,709.736 L66.869,795.736 L1309.869,795.736 L1309.869,719.736 L1299.869,709.736 L66.869,709.736"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1299.869,709.736 L1299.869,719.736 L1309.869,719.736 L1299.869,709.736" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="72.869" y="727.305" fill="#000" font-size="13">{</text>
+        <text x="89.323" y="742.615" fill="#000" font-size="13" textLength="131.219">"status": "REDIRECT",</text>
+        <text x="89.323" y="757.926" fill="#000" font-size="13" textLength="345.116">"token": "6a31ccca-ceba-4998-a3b0-16ae5e182ab0",</text>
+        <text x="89.323" y="773.236" fill="#000" font-size="13" textLength="1206.524">"deviceRedirectUrl":
+            "https://mno.com/authorization?state=6a31ccca-ceba-4998-a3b0-16ae5e182ab0&amp;redirect_uri=https%3A%2F%2Fapi.infobip.com%2Fmi%2Fverification%2F1%2Fcomplete"
+        </text>
+        <text x="72.869" y="788.547" fill="#000" font-size="13">}</text>
+        <polygon points="160.137,818.6,150.137,822.6,160.137,826.6,156.137,822.6" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="154.137" y1="822.6" x2="461.825" y2="822.6" style="stroke:#181818;stroke-width:1;"/>
+        <text x="166.137" y="817.857" fill="#000" font-size="13" textLength="252.491">6. Redirect device to MNO authorization</text>
+        <path d="M15,835.6 L15,921.6 L596,921.6 L596,845.6 L586,835.6 L15,835.6" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M586,835.6 L586,845.6 L596,845.6 L586,835.6" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <text x="21" y="853.168" fill="#000" font-size="13" textLength="24.661">302</text>
+        <text x="21" y="868.479" fill="#000" font-size="13">@</text>
+        <text x="21" y="883.789" fill="#000" font-size="13" textLength="200.795">https://mno.com/authorization</text>
+        <text x="37.453" y="899.1" fill="#000" font-size="13" textLength="324.188">?state=6a31ccca-ceba-4998-a3b0-16ae5e182ab0</text>
+        <text x="37.453" y="914.41" fill="#000" font-size="13" textLength="544.508">&amp;redirect_uri=https%3A%2F%2Fapi.infobip.com%2Fmi%2Fverification%2F1%2Fcomplete</text>
+        <polygon points="1109.247,944.463,1119.247,948.463,1109.247,952.463,1113.247,948.463" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="149.137" y1="948.463" x2="1115.247" y2="948.463" style="stroke:#181818;stroke-width:1;"/>
+        <text x="156.137" y="943.721" fill="#000" font-size="13" textLength="187.929">7. Authorize device with MNO</text>
+        <path d="M89.946,961.463 L89.946,1016.463 L1179.946,1016.463 L1179.946,971.463 L1169.946,961.463 L89.946,961.463"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1169.946,961.463 L1169.946,971.463 L1179.946,971.463 L1169.946,961.463" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="95.946" y="979.031" fill="#000" font-size="13" textLength="24.661">GET</text>
+        <text x="95.946" y="994.342" fill="#000" font-size="13">@</text>
+        <text x="95.946" y="1009.652" fill="#000" font-size="13" textLength="1069.491">
+            https://mno.com/authorization?state=6a31ccca-ceba-4998-a3b0-16ae5e182ab0&amp;redirect_uri=https%3A%2F%2Fapi.infobip.com%2Fmi%2Fverification%2F1%2Fcomplete
+        </text>
+        <polygon points="160.137,1039.705,150.137,1043.705,160.137,1047.705,156.137,1043.705" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <polygon points="1109.247,1039.705,1119.247,1043.705,1109.247,1047.705,1113.247,1043.705" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="154.137" y1="1043.705" x2="1115.247" y2="1043.705" style="stroke:#181818;stroke-width:1;"/>
+        <text x="166.137" y="1038.963" fill="#000" font-size="13" textLength="280.643">8. Redirect mobile device over MNO network</text>
+        <polygon points="160.137,1069.016,150.137,1073.016,160.137,1077.016,156.137,1073.016" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="154.137" y1="1073.016" x2="1120.247" y2="1073.016" style="stroke:#181818;stroke-width:1;"/>
+        <text x="166.137" y="1068.273" fill="#000" font-size="13" textLength="323.54">9. Redirect mobile device back to Infobip with code
+        </text>
+        <path d="M115.232,1086.016 L115.232,1141.016 L1154.232,1141.016 L1154.232,1096.016 L1144.232,1086.016 L115.232,1086.016"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1144.232,1086.016 L1144.232,1096.016 L1154.232,1096.016 L1144.232,1086.016" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="247.116" y="1103.584" fill="#000" font-size="13" textLength="24.661">302</text>
+        <text x="247.116" y="1118.895" fill="#000" font-size="13">@</text>
+        <text x="247.116" y="1134.205" fill="#000" font-size="13" textLength="767.152">
+            https://api.infobip.com/mi/verification/1/complete?state=6a31ccca-ceba-4998-a3b0-16ae5e182ab0&amp;code=mno_code
+        </text>
+        <polygon points="902.892,1164.258,912.892,1168.258,902.892,1172.258,906.892,1168.258" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="149.137" y1="1168.258" x2="908.892" y2="1168.258" style="stroke:#181818;stroke-width:1;"/>
+        <text x="156.137" y="1163.516" fill="#000" font-size="13" textLength="192.366">10. Bring MNO code to Infobip</text>
+        <path d="M111.516,1181.258 L111.516,1236.258 L951.516,1236.258 L951.516,1191.258 L941.516,1181.258 L111.516,1181.258"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M941.516,1181.258 L941.516,1191.258 L951.516,1191.258 L941.516,1181.258" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="143.938" y="1198.826" fill="#000" font-size="13" textLength="24.661">GET</text>
+        <text x="143.938" y="1214.137" fill="#000" font-size="13">@</text>
+        <text x="143.938" y="1229.447" fill="#000" font-size="13" textLength="767.152">
+            https://api.infobip.com/mi/verification/1/complete?state=6a31ccca-ceba-4998-a3b0-16ae5e182ab0&amp;code=mno_code
+        </text>
+        <polygon points="925.892,1259.5,915.892,1263.5,925.892,1267.5,921.892,1263.5" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <polygon points="1109.247,1259.5,1119.247,1263.5,1109.247,1267.5,1113.247,1263.5" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="919.892" y1="1263.5" x2="1115.247" y2="1263.5" style="stroke:#181818;stroke-width:1;"/>
+        <text x="931.892" y="1258.758" fill="#000" font-size="13" textLength="182.355">11. Exchange data with MNO</text>
+        <path d="M892.538,1276.5 L892.538,1331.5 L1143.538,1331.5 L1143.538,1286.5 L1133.538,1276.5 L892.538,1276.5"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1133.538,1276.5 L1133.538,1286.5 L1143.538,1286.5 L1133.538,1276.5" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="949.274" y="1294.068" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="949.274" y="1309.379" fill="#000" font-size="13">@</text>
+        <text x="949.274" y="1324.689" fill="#000" font-size="13" textLength="128.591">https://mno.com/...</text>
+        <polygon points="473.825,1354.742,463.825,1358.742,473.825,1362.742,469.825,1358.742" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="467.825" y1="1358.742" x2="913.892" y2="1358.742" style="stroke:#181818;stroke-width:1;"/>
+        <text x="479.825" y="1354" fill="#000" font-size="13" textLength="428.067">12. Send verification result to Enterprise over provided
+            "callbackUrl"
+        </text>
+        <path d="M499.63,1371.742 L499.63,1503.742 L877.63,1503.742 L877.63,1381.742 L867.63,1371.742 L499.63,1371.742"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M867.63,1371.742 L867.63,1381.742 L877.63,1381.742 L867.63,1371.742" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="505.63" y="1389.311" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="505.63" y="1404.621" fill="#000" font-size="13">@</text>
+        <text x="505.63" y="1419.932" fill="#000" font-size="13" textLength="347.439">https://enterprise.com/my-callback-webook/my-path
+        </text>
+        <text x="505.63" y="1435.242" fill="#000" font-size="13"> </text>
+        <text x="505.63" y="1450.553" fill="#000" font-size="13">{</text>
+        <text x="522.083" y="1465.863" fill="#000" font-size="13" textLength="105.523">"result": "VALID",</text>
+        <text x="522.083" y="1481.174" fill="#000" font-size="13" textLength="341.002">"token": "6a31ccca-ceba-4998-a3b0-16ae5e182ab0"
+        </text>
+        <text x="505.63" y="1496.484" fill="#000" font-size="13">}</text>
+        <polygon points="160.137,1526.537,150.137,1530.537,160.137,1534.537,156.137,1530.537" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="154.137" y1="1530.537" x2="913.892" y2="1530.537" style="stroke:#181818;stroke-width:1;"/>
+        <text x="166.137" y="1525.795" fill="#000" font-size="13" textLength="270.772">13. Redirect mobile to provided "returnUrl"</text>
+        <path d="M389.016,1543.537 L389.016,1598.537 L674.016,1598.537 L674.016,1553.537 L664.016,1543.537 L389.016,1543.537"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M664.016,1543.537 L664.016,1553.537 L674.016,1553.537 L664.016,1543.537" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="395.016" y="1561.105" fill="#000" font-size="13" textLength="24.661">302</text>
+        <text x="395.016" y="1576.416" fill="#000" font-size="13">@</text>
+        <text x="395.016" y="1591.727" fill="#000" font-size="13" textLength="264.996">https://enterprise.com/my-site/my-shop</text>
+        <polygon points="450.825,1621.779,460.825,1625.779,450.825,1629.779,454.825,1625.779" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="149.137" y1="1625.779" x2="456.825" y2="1625.779" style="stroke:#181818;stroke-width:1;"/>
+        <text x="156.137" y="1621.037" fill="#000" font-size="13" textLength="289.688">14. Device redirected to Enterprise "returnUrl"
+        </text>
+        <path d="M106.41,1638.779 L106.41,1693.779 L505.41,1693.779 L505.41,1648.779 L495.41,1638.779 L106.41,1638.779"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M495.41,1638.779 L495.41,1648.779 L505.41,1648.779 L495.41,1638.779" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="168.983" y="1656.348" fill="#000" font-size="13" textLength="24.661">GET</text>
+        <text x="168.983" y="1671.658" fill="#000" font-size="13">@</text>
+        <text x="168.983" y="1686.969" fill="#000" font-size="13" textLength="264.996">https://enterprise.com/my-site/my-shop</text>
+        <?plantuml-src pLPjRzem4FwUNs4XTLzM0e6M0bgtqPLLbVeoqPUlaKcknIB4aMDesRJ_lhCJvmKIscxJj8eIOf_Fp_FS-SuH5P9vBAAX98rBFcK1a5DOCGyQXCOa6R6YejKub20YmUB497yjcvs73xWuqZRfxxB1vTLriiVLjMMbMpS_5lmDYMEJqLBEk63VWVWQbXLo2OIlGAJWzWi0piQtrcTh9cKK3rijo2PiZozQr7YoRTk2q2VAasNbozNkAT8XwTZa348G57TB1yd8yo2EoIsVGrZ0aNlODqI_NTyKaT28sIoPog2qd1PNpqvBQd_M3ulWNyCB609tcTyOeeWdRix2pQVsIxOnU09ahNr4u_Y9YspLeq3zNRcEG2r9ZT23Zqz6WxXX_IpeOyXlXAPhPxB83JtIyM9WKcvK2-Zg1MhlL1EtD9wYXEU82OXTfYoxlNQxXAecQWSskGV17jOacl4GIBXSJ17H4vEpB0d_970Brbef_yoZal4GOwXVrvPbybIF8xKJe0Atg6IOnvg7COf-fW82Ak1IB27bhmbSQVnAglTEftjms3lg3xBWqo2OKcz-9m9bK9FrYtNJ63QVOChvN0r5LCwC7qoTfGXVz18p2Vevur4vG-fIvD1MPvlGeZBaRdAnEmAfDB6aSXahI9FnwVba_ENMuCsofqUxZkTvjEd1b3OF1eD-atQdxQRJet08Jhz3fsspA2aU4_0nfpovGNOHybA5q4W_AGHm_9fDtedKhxiKx5XxtUkEzZfVyREHGJYoOFXLp29yTV0VPwC093Hs97fIyeQaPnF39QsBU0gtrQvMsbJrRhjJIFLA4RHuRr12s_zTEGfQv4q2cGx9qNPtI4wwwYXRRKAFbXl4_nNtRQ8V3DD-8ToBP2xbcp34k8SWiSRFSIs-539bKBjKbGILDURqQkayxaEDTkLqURao6bvl4LHjVunXSJMEgiXdfTvfs-H4iF1HqrVs1J8L5CnCEGN-BGqZTHPO1syuusTlHiD7Z0kLj2g1JJzLenlzoMHm-KfJKuyTlDFSAAiYGu8zTXb8fLsXrEXz8y5Np0U_t6fsD_eDVAzkHbbBJE2ewdm_kZW__RsYNtU1COV2wMwV2XGW9vptnAeuL9NFtGspCfLBiS6RItBl9gQe88voKAfHlV4MN0li5m00?>
+    </g>
+</svg>

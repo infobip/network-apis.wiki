@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" data-diagram-type="SEQUENCE"
+     style="width:1759px;height:2243px;background:#FFFFFF;" width="1759px" height="2243px" viewBox="0 0 1759 2243" zoomAndPan="magnify"
+     preserveAspectRatio="none" contentStyleType="text/css"><?plantuml 1.2026.8?>
+    <defs/>
+    <g font-family="sans-serif">
+        <rect x="16" y="11" width="832.441" height="2217.895" fill="#FDFDFD" style="stroke:#181818;stroke-width:0.5;"/>
+        <text x="392.652" y="23.568" fill="#000" font-size="13" textLength="79.136" font-weight="700">User Device</text>
+        <g>
+            <title>Android</title>
+            <rect x="91.8" y="61.799" width="8" height="2129.607" fill="#000" fill-opacity="0"/>
+            <line x1="95.3" y1="61.799" x2="95.3" y2="2191.406" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <g>
+            <title>Mobile App</title>
+            <rect x="469.466" y="61.799" width="8" height="2129.607" fill="#000" fill-opacity="0"/>
+            <line x1="472.966" y1="61.799" x2="472.966" y2="2191.406" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <g>
+            <title>Enterprise</title>
+            <rect x="1232.416" y="61.799" width="8" height="2129.607" fill="#000" fill-opacity="0"/>
+            <line x1="1235.916" y1="61.799" x2="1235.916" y2="2191.406" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <g>
+            <title>Infobip</title>
+            <rect x="1492.419" y="61.799" width="8" height="2129.607" fill="#000" fill-opacity="0"/>
+            <line x1="1495.919" y1="61.799" x2="1495.919" y2="2191.406" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <g>
+            <title>MNO</title>
+            <rect x="1721.128" y="61.799" width="8" height="2129.607" fill="#000" fill-opacity="0"/>
+            <line x1="1724.628" y1="61.799" x2="1724.628" y2="2191.406" style="stroke:#181818;stroke-width:0.5;stroke-dasharray:5,5;"/>
+        </g>
+        <rect x="61.127" y="30.311" width="68.346" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="68.127" y="50.846" fill="#000" font-size="14" textLength="54.346">Android</text>
+        <rect x="427.428" y="30.311" width="91.075" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="434.428" y="50.846" fill="#000" font-size="14" textLength="77.075">Mobile App</text>
+        <rect x="1194.633" y="30.311" width="82.564" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="1201.633" y="50.846" fill="#000" font-size="14" textLength="68.564">Enterprise</text>
+        <rect x="1464.85" y="30.311" width="62.139" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="1471.85" y="50.846" fill="#000" font-size="14" textLength="48.139">Infobip</text>
+        <rect x="1700.99" y="30.311" width="47.277" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="1707.99" y="50.846" fill="#000" font-size="14" textLength="33.277">MNO</text>
+        <rect x="61.127" y="2191.406" width="68.346" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="68.127" y="2211.941" fill="#000" font-size="14" textLength="54.346">Android</text>
+        <rect x="427.428" y="2191.406" width="91.075" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="434.428" y="2211.941" fill="#000" font-size="14" textLength="77.075">Mobile App</text>
+        <rect x="1194.633" y="2191.406" width="82.564" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="1201.633" y="2211.941" fill="#000" font-size="14" textLength="68.564">Enterprise</text>
+        <rect x="1464.85" y="2191.406" width="62.139" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="1471.85" y="2211.941" fill="#000" font-size="14" textLength="48.139">Infobip</text>
+        <rect x="1700.99" y="2191.406" width="47.277" height="30.488" fill="#E2E2F0" style="stroke:#181818;stroke-width:0.5;" rx="2.5"
+              ry="2.5"/>
+        <text x="1707.99" y="2211.941" fill="#000" font-size="14" textLength="33.277">MNO</text>
+        <polygon points="106.3,87.109,96.3,91.109,106.3,95.109,102.3,91.109" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="100.3" y1="91.109" x2="471.966" y2="91.109" style="stroke:#181818;stroke-width:1;"/>
+        <text x="112.3" y="86.367" fill="#000" font-size="13" textLength="233.956">1. Get carrier IDs for active SIM cards</text>
+        <polygon points="460.966,116.42,470.966,120.42,460.966,124.42,464.966,120.42" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="95.3" y1="120.42" x2="466.966" y2="120.42" style="stroke:#181818;stroke-width:1;"/>
+        <text x="102.3" y="115.678" fill="#000" font-size="13" textLength="92.257">2. Carrier ID(s)</text>
+        <path d="M60.445,133.42 L60.445,158.42 L507.445,158.42 L507.445,143.42 L497.445,133.42 L60.445,133.42"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M497.445,133.42 L497.445,143.42 L507.445,143.42 L497.445,133.42" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <text x="238.411" y="150.988" fill="#000" font-size="13" textLength="82.443">[1234, 5678]</text>
+        <polygon points="1223.916,181.041,1233.916,185.041,1223.916,189.041,1227.916,185.041" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="472.966" y1="185.041" x2="1229.916" y2="185.041" style="stroke:#181818;stroke-width:1;"/>
+        <text x="479.966" y="180.299" fill="#000" font-size="13" textLength="92.257">3. Carrier ID(s)</text>
+        <path d="M434.556,198.041 L434.556,315.041 L1273.556,315.041 L1273.556,208.041 L1263.556,198.041 L434.556,198.041"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1263.556,198.041 L1263.556,208.041 L1273.556,208.041 L1263.556,198.041" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="739.869" y="215.609" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="739.869" y="230.92" fill="#000" font-size="13">@</text>
+        <text x="739.869" y="246.23" fill="#000" font-size="13" textLength="220.143">https://enterprise.com/dcql/verify</text>
+        <text x="739.869" y="261.541" fill="#000" font-size="13"> </text>
+        <text x="739.869" y="276.852" fill="#000" font-size="13">{</text>
+        <text x="756.322" y="292.162" fill="#000" font-size="13" textLength="159.732">"carrierIds": [1234, 5678]</text>
+        <text x="739.869" y="307.473" fill="#000" font-size="13">}</text>
+        <line x1="1235.916" y1="341.525" x2="1277.916" y2="341.525" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="1277.916" y1="341.525" x2="1277.916" y2="354.525" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="1236.916" y1="354.525" x2="1277.916" y2="354.525" style="stroke:#181818;stroke-width:1;"/>
+        <polygon points="1246.916,350.525,1236.916,354.525,1246.916,358.525,1242.916,354.525" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <text x="1242.916" y="336.783" fill="#000" font-size="13" textLength="115.134">4. Generate nonce</text>
+        <polygon points="1483.919,379.836,1493.919,383.836,1483.919,387.836,1487.919,383.836" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="1235.916" y1="383.836" x2="1489.919" y2="383.836" style="stroke:#181818;stroke-width:1;"/>
+        <text x="1242.916" y="379.094" fill="#000" font-size="13" textLength="103.867">5. DCQL request</text>
+        <path d="M1139.46,396.836 L1139.46,528.836 L1591.46,528.836 L1591.46,406.836 L1581.46,396.836 L1139.46,396.836"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1581.46,396.836 L1581.46,406.836 L1591.46,406.836 L1581.46,396.836" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="1145.46" y="414.404" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="1145.46" y="429.715" fill="#000" font-size="13">@</text>
+        <text x="1145.46" y="445.025" fill="#000" font-size="13" textLength="431.914">
+            https://api.infobip.com/camara/number-verification/v2/dcql/verify
+        </text>
+        <text x="1145.46" y="460.336" fill="#000" font-size="13"> </text>
+        <text x="1145.46" y="475.646" fill="#000" font-size="13">{</text>
+        <text x="1161.914" y="490.957" fill="#000" font-size="13" textLength="163.846">"carrierIds": [1234, 5678],</text>
+        <text x="1161.914" y="506.268" fill="#000" font-size="13" textLength="344.373">"nonce": "2307e608-e619-4df5-a460-a99b4446f3f0"
+        </text>
+        <text x="1145.46" y="521.578" fill="#000" font-size="13">}</text>
+        <line x1="1495.919" y1="586.252" x2="1537.919" y2="586.252" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="1537.919" y1="586.252" x2="1537.919" y2="599.252" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="1496.919" y1="599.252" x2="1537.919" y2="599.252" style="stroke:#181818;stroke-width:1;"/>
+        <polygon points="1506.919,595.252,1496.919,599.252,1506.919,603.252,1502.919,599.252" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <text x="1502.919" y="550.889" fill="#000" font-size="13" textLength="179.423">6. Check supported carriers,</text>
+        <text x="1502.919" y="566.199" fill="#000" font-size="13" textLength="214.709">build credential_authorization_jwt</text>
+        <text x="1502.919" y="581.51" fill="#000" font-size="13" textLength="134.418">per supported carrier</text>
+        <polygon points="1246.916,624.563,1236.916,628.563,1246.916,632.563,1242.916,628.563" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="1240.916" y1="628.563" x2="1494.919" y2="628.563" style="stroke:#181818;stroke-width:1;"/>
+        <text x="1252.916" y="623.82" fill="#000" font-size="13" textLength="113.617">7. DCQL response</text>
+        <path d="M1127.295,641.563 L1127.295,895.563 L1604.295,895.563 L1604.295,651.563 L1594.295,641.563 L1127.295,641.563"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1594.295,641.563 L1594.295,651.563 L1604.295,651.563 L1594.295,641.563" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="1133.295" y="659.131" fill="#000" font-size="13">{</text>
+        <text x="1149.748" y="674.441" fill="#000" font-size="13" textLength="55.047">"1234": {</text>
+        <text x="1166.201" y="689.752" fill="#000" font-size="13" textLength="158.438">"id": "miapi.infobip.com",</text>
+        <text x="1166.201" y="705.063" fill="#000" font-size="13" textLength="232.432">"format": "dc-authorization+sd-jwt",</text>
+        <text x="1166.201" y="720.373" fill="#000" font-size="13" textLength="53.587">"meta": {</text>
+        <text x="1182.655" y="735.684" fill="#000" font-size="13" textLength="345.649">"credential_authorization_jwt": "&lt;signed-ES256-jwt>",</text>
+        <text x="1182.655" y="750.994" fill="#000" font-size="13" textLength="406.885">"vct_values":
+            ["number-verification/verify-phone-number/ts43"]
+        </text>
+        <text x="1166.201" y="766.305" fill="#000" font-size="13" textLength="8.341">},</text>
+        <text x="1166.201" y="781.615" fill="#000" font-size="13" textLength="373.693">"claims": [{"path": ["android_carrier_hint"],
+            "values": [1234]}]
+        </text>
+        <text x="1149.748" y="796.926" fill="#000" font-size="13" textLength="8.341">},</text>
+        <text x="1149.748" y="812.236" fill="#000" font-size="13" textLength="55.047">"5678": {</text>
+        <text x="1166.201" y="827.547" fill="#000" font-size="13" textLength="84.938">"status": 404,</text>
+        <text x="1166.201" y="842.857" fill="#000" font-size="13" textLength="141.673">"code": "NOT_FOUND",</text>
+        <text x="1166.201" y="858.168" fill="#000" font-size="13" textLength="146.459">"message": "Not found"</text>
+        <text x="1149.748" y="873.479" fill="#000" font-size="13">}</text>
+        <text x="1133.295" y="888.789" fill="#000" font-size="13">}</text>
+        <line x1="1235.916" y1="968.773" x2="1277.916" y2="968.773" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="1277.916" y1="968.773" x2="1277.916" y2="981.773" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="1236.916" y1="981.773" x2="1277.916" y2="981.773" style="stroke:#181818;stroke-width:1;"/>
+        <polygon points="1246.916,977.773,1236.916,981.773,1246.916,985.773,1242.916,981.773" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <text x="1242.916" y="918.1" fill="#000" font-size="13" textLength="174.44">8. Build OpenID4VP request</text>
+        <text x="1242.916" y="933.41" fill="#000" font-size="13" textLength="200.123">(wrap DCQL credential object in</text>
+        <text x="1242.916" y="948.721" fill="#000" font-size="13" textLength="246.003">dcql_query, add nonce, response_type,</text>
+        <text x="1242.916" y="964.031" fill="#000" font-size="13" textLength="103.568">response_mode)</text>
+        <polygon points="483.966,1007.084,473.966,1011.084,483.966,1015.084,479.966,1011.084" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="477.966" y1="1011.084" x2="1234.916" y2="1011.084" style="stroke:#181818;stroke-width:1;"/>
+        <text x="489.966" y="1006.342" fill="#000" font-size="13" textLength="325.679">9. Nonce, chosen carrier ID and OpenID4VP request
+        </text>
+        <path d="M531.376,1024.084 L531.376,1355.084 L1177.376,1355.084 L1177.376,1034.084 L1167.376,1024.084 L531.376,1024.084"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1167.376,1024.084 L1167.376,1034.084 L1177.376,1034.084 L1167.376,1024.084" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="537.376" y="1041.652" fill="#000" font-size="13">{</text>
+        <text x="553.829" y="1056.963" fill="#000" font-size="13" textLength="348.486">"nonce": "2307e608-e619-4df5-a460-a99b4446f3f0",
+        </text>
+        <text x="553.829" y="1072.273" fill="#000" font-size="13" textLength="107.656">"carrierId": 1234,</text>
+        <text x="553.829" y="1087.584" fill="#000" font-size="13" textLength="139.737">"credentialRequest": "{</text>
+        <text x="570.282" y="1102.895" fill="#000" font-size="13" textLength="85.858">\"requests\":[</text>
+        <text x="586.735" y="1118.205" fill="#000" font-size="13">{</text>
+        <text x="603.188" y="1133.516" fill="#000" font-size="13" textLength="262.317">\"protocol\":\"openid4vp-v1-unsigned\",</text>
+        <text x="603.188" y="1148.826" fill="#000" font-size="13" textLength="59.09">\"data\":{</text>
+        <text x="619.641" y="1164.137" fill="#000" font-size="13" textLength="202.96">\"response_type\":\"vp_token\",</text>
+        <text x="619.641" y="1179.447" fill="#000" font-size="13" textLength="194.721">\"response_mode\":\"dc_api\",</text>
+        <text x="619.641" y="1194.758" fill="#000" font-size="13" textLength="371.643">\"nonce\":\"2307e608-e619-4df5-a460-a99b4446f3f0\",
+        </text>
+        <text x="619.641" y="1210.068" fill="#000" font-size="13" textLength="100.572">\"dcql_query\":{</text>
+        <text x="636.094" y="1225.379" fill="#000" font-size="13" textLength="100.585">\"credentials\":[</text>
+        <text x="652.548" y="1240.689" fill="#000" font-size="13" textLength="29.021">{ ... }</text>
+        <text x="636.094" y="1256" fill="#000" font-size="13">]</text>
+        <text x="619.641" y="1271.311" fill="#000" font-size="13">}</text>
+        <text x="603.188" y="1286.621" fill="#000" font-size="13">}</text>
+        <text x="586.735" y="1301.932" fill="#000" font-size="13">}</text>
+        <text x="570.282" y="1317.242" fill="#000" font-size="13">]</text>
+        <text x="553.829" y="1332.553" fill="#000" font-size="13" textLength="608.677">}" // JSON string: OpenID4VP request wrapping the
+            DCQL credential for carrier 1234 from step 7
+        </text>
+        <text x="537.376" y="1347.863" fill="#000" font-size="13">}</text>
+        <polygon points="106.3,1377.916,96.3,1381.916,106.3,1385.916,102.3,1381.916" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="100.3" y1="1381.916" x2="471.966" y2="1381.916" style="stroke:#181818;stroke-width:1;"/>
+        <text x="112.3" y="1377.174" fill="#000" font-size="13" textLength="353.666">10.
+            CredentialManager.getCredential(credentialRequest)
+        </text>
+        <polygon points="1712.628,1422.537,1722.628,1426.537,1712.628,1430.537,1716.628,1426.537" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="95.3" y1="1426.537" x2="1718.628" y2="1426.537" style="stroke:#181818;stroke-width:1;"/>
+        <text x="102.3" y="1406.484" fill="#000" font-size="13" textLength="213.091">11. TS.43 request for temp_token</text>
+        <text x="102.3" y="1421.795" fill="#000" font-size="13" textLength="155.854">(EAP-AKA SIM challenge)</text>
+        <polygon points="106.3,1451.848,96.3,1455.848,106.3,1459.848,102.3,1455.848" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="100.3" y1="1455.848" x2="1723.628" y2="1455.848" style="stroke:#181818;stroke-width:1;"/>
+        <text x="112.3" y="1451.105" fill="#000" font-size="13" textLength="99.347">12. temp_token</text>
+        <line x1="95.3" y1="1531.09" x2="137.3" y2="1531.09" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="137.3" y1="1531.09" x2="137.3" y2="1544.09" style="stroke:#181818;stroke-width:1;"/>
+        <line x1="96.3" y1="1544.09" x2="137.3" y2="1544.09" style="stroke:#181818;stroke-width:1;"/>
+        <polygon points="106.3,1540.09,96.3,1544.09,106.3,1548.09,102.3,1544.09" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <text x="102.3" y="1480.416" fill="#000" font-size="13" textLength="177.404">13. Build SD-JWT (vp_token)</text>
+        <text x="102.3" y="1495.727" fill="#000" font-size="13" textLength="215.154">encrypt temp_token with Infobip's</text>
+        <text x="102.3" y="1511.037" fill="#000" font-size="13" textLength="169.171">ephemeral public key from</text>
+        <text x="102.3" y="1526.348" fill="#000" font-size="13" textLength="178.648">credential_authorization_jwt</text>
+        <polygon points="460.966,1569.4,470.966,1573.4,460.966,1577.4,464.966,1573.4" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="95.3" y1="1573.4" x2="466.966" y2="1573.4" style="stroke:#181818;stroke-width:1;"/>
+        <text x="102.3" y="1568.658" fill="#000" font-size="13" textLength="142.048">14. vp_token (SD-JWT)</text>
+        <path d="M60.445,1586.4 L60.445,1611.4 L507.445,1611.4 L507.445,1596.4 L497.445,1586.4 L60.445,1586.4"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M497.445,1586.4 L497.445,1596.4 L507.445,1596.4 L497.445,1586.4" style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <text x="179.978" y="1603.969" fill="#000" font-size="13" textLength="199.31">"&lt;Issuer JWT>~&lt;Binding JWT>"</text>
+        <polygon points="1223.916,1634.021,1233.916,1638.021,1223.916,1642.021,1227.916,1638.021" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="472.966" y1="1638.021" x2="1229.916" y2="1638.021" style="stroke:#181818;stroke-width:1;"/>
+        <text x="479.966" y="1633.279" fill="#000" font-size="13" textLength="142.048">15. vp_token (SD-JWT)</text>
+        <path d="M434.556,1651.021 L434.556,1783.021 L1273.556,1783.021 L1273.556,1661.021 L1263.556,1651.021 L434.556,1651.021"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1263.556,1651.021 L1263.556,1661.021 L1273.556,1661.021 L1263.556,1651.021" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="730.405" y="1668.59" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="730.405" y="1683.9" fill="#000" font-size="13">@</text>
+        <text x="730.405" y="1699.211" fill="#000" font-size="13" textLength="186.545">https://enterprise.com/verify</text>
+        <text x="730.405" y="1714.521" fill="#000" font-size="13"> </text>
+        <text x="730.405" y="1729.832" fill="#000" font-size="13">{</text>
+        <text x="746.858" y="1745.143" fill="#000" font-size="13" textLength="222.619">"phoneNumber": "+33612345678",</text>
+        <text x="746.858" y="1760.453" fill="#000" font-size="13" textLength="159.51">"vpToken": "&lt;vp_token>"</text>
+        <text x="730.405" y="1775.764" fill="#000" font-size="13">}</text>
+        <polygon points="1483.919,1805.816,1493.919,1809.816,1483.919,1813.816,1487.919,1809.816" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="1235.916" y1="1809.816" x2="1489.919" y2="1809.816" style="stroke:#181818;stroke-width:1;"/>
+        <text x="1242.916" y="1805.074" fill="#000" font-size="13" textLength="210.044">16. Verify Phone Number request</text>
+        <path d="M1156.26,1822.816 L1156.26,1985.816 L1575.26,1985.816 L1575.26,1832.816 L1565.26,1822.816 L1156.26,1822.816"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1565.26,1822.816 L1565.26,1832.816 L1575.26,1832.816 L1565.26,1822.816" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="1162.26" y="1840.385" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="1162.26" y="1855.695" fill="#000" font-size="13">@</text>
+        <text x="1162.26" y="1871.006" fill="#000" font-size="13" textLength="398.315">
+            https://api.infobip.com/camara/number-verification/v2/verify
+        </text>
+        <text x="1162.26" y="1886.316" fill="#000" font-size="13"> </text>
+        <text x="1162.26" y="1901.627" fill="#000" font-size="13" textLength="252.084">Authorization: "Bearer &lt;access_token>"</text>
+        <text x="1162.26" y="1916.938" fill="#000" font-size="13" textLength="175.398">X-Correlator: "&lt;vp_token>"</text>
+        <text x="1162.26" y="1932.248" fill="#000" font-size="13"> </text>
+        <text x="1162.26" y="1947.559" fill="#000" font-size="13">{</text>
+        <text x="1178.713" y="1962.869" fill="#000" font-size="13" textLength="218.505">"phoneNumber": "+33612345678"</text>
+        <text x="1162.26" y="1978.18" fill="#000" font-size="13">}</text>
+        <polygon points="1506.919,2008.232,1496.919,2012.232,1506.919,2016.232,1502.919,2012.232" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <polygon points="1712.628,2008.232,1722.628,2012.232,1712.628,2016.232,1716.628,2012.232" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="1500.919" y1="2012.232" x2="1718.628" y2="2012.232" style="stroke:#181818;stroke-width:1;"/>
+        <text x="1512.919" y="2007.49" fill="#000" font-size="13" textLength="182.355">17. Exchange data with MNO</text>
+        <path d="M1473.565,2025.232 L1473.565,2080.232 L1746.565,2080.232 L1746.565,2035.232 L1736.565,2025.232 L1473.565,2025.232"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1736.565,2025.232 L1736.565,2035.232 L1746.565,2035.232 L1736.565,2025.232" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="1541.478" y="2042.801" fill="#000" font-size="13" textLength="32.506">POST</text>
+        <text x="1541.478" y="2058.111" fill="#000" font-size="13">@</text>
+        <text x="1541.478" y="2073.422" fill="#000" font-size="13" textLength="128.591">https://mno.com/...</text>
+        <polygon points="1246.916,2103.475,1236.916,2107.475,1246.916,2111.475,1242.916,2107.475" fill="#181818"
+                 style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        <line x1="1240.916" y1="2107.475" x2="1494.919" y2="2107.475" style="stroke:#181818;stroke-width:1;"/>
+        <text x="1252.916" y="2102.732" fill="#000" font-size="13" textLength="219.794">18. Verify Phone Number response</text>
+        <path d="M1240.74,2120.475 L1240.74,2175.475 L1490.74,2175.475 L1490.74,2130.475 L1480.74,2120.475 L1240.74,2120.475"
+              style="stroke:#181818;stroke-width:0.5;" fill="#FEFFDD"/>
+        <path d="M1480.74,2120.475 L1480.74,2130.475 L1490.74,2130.475 L1480.74,2120.475" style="stroke:#181818;stroke-width:0.5;"
+              fill="#FEFFDD"/>
+        <text x="1246.74" y="2138.043" fill="#000" font-size="13">{</text>
+        <text x="1254.967" y="2153.354" fill="#000" font-size="13" textLength="221.127">"devicePhoneNumberVerified": true</text>
+        <text x="1246.74" y="2168.664" fill="#000" font-size="13">}</text>
+        <?plantuml-src lLTjJoCt4Fw-lsAq_L3GPHD2bW0HGeKBTygr9BJXhfKkA79s7U9ZO_kyJe0Y-jixzhvl2ABteV05h-VjcNbcFCp40xYVOwgWJzSie2xyzA5lVXr9b6O1auHhSCzug0GBNI0nf7zN1Ix5Z4KKpgIqCiaHJmxb8Sp4GrNwWckgf68njTB5iIesu7EqarXC_wvv7OuITyEHu-G-mJlDWkn1kmaVgOQ0ACKGvQ0Vmrme885cQmhZmQMv2cF7IJMCScwf1_jDU9-hxiIx3XUQWbZZELLe55Y_jlSxVWCEkeT7DnQu4Qu5Lc3jGMUxyLodKKhErMXyxVpYBBIMSQ_LelbDCn3BLXXyZrgeo-QFZlFa0FwuAUn16Bizg8JtN0gmS56Fq3VPurGHZ8iB7cm8fsNfmK4J-kz__mqK_RwYiIv1AHGQMH5hG8XaJPPSMIG1MH95Mdord57bMKWi89e9tbhl_pUSZUJUnevNxdvdxv1szuuyscqVUtuuF_28tztpoF7npFVzxhmpttChoKbZhe3jOk4MDBY3U2MbK9g66S7YneJFLYp23ug6M256eYbPwOLGx6yBOVhjNa-unCHiA5USbSjmc2Stbe8Z4uhifXfbcgGvCLb0oCd9Vi46nXGiMItVRgCGmTvO4ct4mi2hnFqk3ZqClIoyf9fKF2IrU0MuCNmIirjEG-zYl7_GDIPFIpQjXNMWfsiI8OzCDTqNUM3hxyc5uDHB15ewzZlkJMxgkHHf416sjDQUN4dqmjebIGDFq-nF5unhzwQ1_dFV9eStpudDr9vhU5NDQwo9NXbvVyylEnMXvTnmT3tzCFeyx5Tp5yVaDhaN6cVIYeTkukUDlNdKX7FBj96aVD3tlrnbpJVXE_UAo8GpHJb0pBxHG0FZ4swQQ8h2wh4190oJvcxa19lgHqcHolbvYLXswz6KvkHn4uQ9YM0XOifB0nSmpvinlZmWYbdwz2EDswXD0rIqiy2f4VEF90PZjoZZn4r3YoTkxsk5aLM69y9I2Iq24Q7mn1K8ZuN-MdhhjhVY2SCdDLudUY7H17KsJMOnb2fWRQ_bL8ixobyoLzCnLR8wOJ359j-kOTDg9T-Ir-rs2XfjXPG85hdVp6xzvmcQpIQsmRRxcnTlDkMhNufJsiukj5hmQJmQGgmLuxUzJPA2QIE9Tw0NTAETp1wHqTpG3EPABD4ObN1OwU4jcyaUlYAvjKl2SHoevYtLnSUT3ShkLXULuGZju8fpFMxwdJng4vYcoumtVEVYxCex-_KiMNSM98eelpNjZFhLa73TAHGhhWgPJZPtndtlqv_Ni9CHT7V2AG_KezGb8t3Fz29xfNwEKKGkw18tYWZaQXQn0ExeeytSXB_sScnRqDguecG1m4uIqkjRcdioY6EaBA3awUIVatF6GrDYStJVihQr3rvt-GExMssTiS_QqBvgPaQzwtIwXc3svKc7sLfU6__sGSs2ENLVUJhovQMDsyiNwm-kZ1z87FqFcrk6ygnSN0HmJeb2ToSa2F1LpB7yvRqNIj68QA5gCD-Ig1Utk9EyQt2dkdZ0Pi1E03EJ4wAQ_oGsbolpjOPyoOL5ZAFgvMMnmfYZRIb_wpxdXlRViwi2hxN7g7dZj5hHCjf_0G00?>
+    </g>
+</svg>

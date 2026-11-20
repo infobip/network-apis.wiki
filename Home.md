@@ -1,10 +1,21 @@
-# Welcome to the Silent Mobile Verification Demo wiki!
+# Welcome to the Infobip Network APIs Demo wiki!
 
-This is a [Silent mobile verification](https://www.infobip.com/docs/mobile-identity/services/#silent) implementation demonstration meant to ease client integration process.
+This repository demonstrates how to integrate Infobip's Network APIs from an enterprise backend and a mobile app:
+
+* [Silent Mobile Verification](https://www.infobip.com/docs/mobile-identity/services/#silent) (SMV)
+* CAMARA Number Verification, with the device redirected through the mobile network operator
+* SIM-based Number Verification, built on GSMA TS.43 and Android `CredentialManager` (Android only)
 
 ## Getting started guides
-* [Quick start guide](https://github.com/infobip/infobip-silent-mobile-verification-demo#quick-start-guide)
-* [Official API documentation](https://www.infobip.com/docs/api/connectivity/mobile-identity/silent-mobile-verification)
+* [Quick start guide](https://github.com/infobip/network-apis#quick-start-guide)
+* [Enterprise backend README](https://github.com/infobip/network-apis/blob/master/number-verification/backend/README.md)
+* [Mobile application README](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/README.md)
+* [SIM-based Number Verification developer guide](https://github.com/infobip/network-apis/blob/master/number-verification-2.0/docs/Developer_guide_for_NV2_Infobip.md)
+
+## Official API documentation
+* [Silent Mobile Verification](https://www.infobip.com/docs/api/connectivity/mobile-identity/silent-mobile-verification)
+* [Network-based Number Verification](https://www.infobip.com/docs/api/connectivity/camara/network-based-number-verification)
+* [SIM-based Number Verification](https://www.infobip.com/docs/api/connectivity/camara/sim-based-number-verification)
 
 ## Implementation details
 * [Handling verify request on end user client](Handling-verify-request-on-end-user-client)
@@ -12,7 +23,6 @@ This is a [Silent mobile verification](https://www.infobip.com/docs/mobile-ident
 
 ## Verify request flow diagrams
 * [API flow diagram](API-flow-diagram)
-* [API flow diagram for Brazil clients](API-flow-diagram-for-Brazil-clients)
 
 ## FAQ
 * [Why the end user client can not access the backend service?](Why-the-end-user-client-can-not-access-the-backend-service%3F)

@@ -1,60 +1,62 @@
-Technologies used for the demonstration of end-user client implementation: [Flutter](https://flutter.dev/), [Kotlin](https://kotlinlang.org/), [Dart](https://dart.dev/).
+Technologies used for the mobile app: [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html), [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform/#compose-multiplatform), [Ktor](https://ktor.io/). The source is in [`number-verification/mobile-application`](https://github.com/infobip/network-apis/tree/master/number-verification/mobile-application). Most of the logic is shared between Android and iOS in `shared/src/commonMain`, and platform-specific code is in `androidMain` and `iosMain`.
 
-In order to successfully use the Silent Mobile Verification, the end-user client should be able to:
-1. [Switch the device to cellular network](#switch-the-device-to-a-cellular-network)
+The app never calls Infobip directly. All its requests go to the enterprise backend under `/napi`, with the same `Authorization` header. The flows are shown in the [API flow diagram](API-flow-diagram).
+
+To verify a number with a redirect-based flow (SMV or CAMARA Number Verification), the app has to:
+1. [Switch the device to a cellular network](#switch-the-device-to-a-cellular-network)
 2. [Initiate the request and follow redirects](#initiate-the-request-and-follow-redirects)
-3. [Polling the result](#polling-the-result)
+3. [Poll the result](#poll-the-result)
 
-For context, the enterprise backend service should have two endpoints exposed to the end-user client:
-* `/verify` endpoint that starts the verify process
-* `/verify/result/{token}` endpoint for fetching the verification result
+The whole sequence is in [`VerificationRepository`](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/shared/src/commonMain/kotlin/com/infobip/napi/repository/VerificationRepository.kt). The app uses these backend endpoints:
+* `GET /napi/verify/{smv|nv}/{msisdn}` starts the verification
+* `GET /napi/verify/result/{token}` fetches the verification result
+* `GET /napi/device-address`, only when debug is enabled in the app settings. It is called over the cellular network right before the verify request and shows the device address the backend sees.
+
+For SIM-based Number Verification, see [SIM-based Number Verification](#sim-based-number-verification-nv-20).
 
 ## Switch the device to a cellular network
 
-For the [verification process](#initiate-the-request-and-follow-redirects) to work, it is **required** for the end-user client to make the requests **over a cellular network**. Note that the initial verify request toward the enterprise backend needs to be made over a cellular network only if the verify request is being made for Brazil (+55), Germany (+49), or the United Kingdom (+44) numbers. For the purpose of the demonstration, we're assuming that we need to handle these cases.
+The redirects to the network operator **must** go over a cellular network, because the operator identifies the subscriber by the mobile data connection. The app switches to cellular before it sends the verify request and switches back once the redirects finish. This way the initial request also goes over cellular, which SMV requires for some countries (for example Brazil, Germany and the United Kingdom).
 
-The logic of switching the device to a cellular network is done on the platform level, meaning that for Android it is done in Kotlin native, and for iOS in Swift. Since this demo's end-user client is written in Flutter, it uses Flutter's Method Channel in order to communicate between different environments.
+This is platform-specific, behind the [`CellularController`](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/shared/src/commonMain/kotlin/com/infobip/napi/network/CellularController.kt) interface.
 
-### Android implementation
+### Android
+[`AndroidCellularController`](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/shared/src/androidMain/kotlin/com/infobip/napi/network/AndroidCellularController.kt) uses [`ConnectivityManager`](https://developer.android.com/reference/android/net/ConnectivityManager):
+1. Build a `NetworkRequest` with the `TRANSPORT_CELLULAR` transport type and the `NET_CAPABILITY_INTERNET` capability.
+2. Call `requestNetwork` with a `NetworkCallback` and a 5 second timeout.
+3. In `onAvailable`, call `bindProcessToNetwork(network)` so that all following connections of the process use the cellular network.
+4. When done, unregister the callback and call `bindProcessToNetwork(null)` to return to the system default network.
 
-Switching the device to a cellular network on Android is done by utilizing the [Connectivity Manager](https://developer.android.com/reference/android/net/ConnectivityManager) in the following way:
-
-1. Get `ConnectivityManager` service from the provided context.
-2. Define a `NetworkCallback` object that will be used to handle the results of the network request. On success, it should use `ConnectivityManager` `bindProcessToNetwork` method to set the requested network as the default network of the client, meaning that all following connections will be made over this network.
-3. Build a `NetworkRequest` with `TRANSPORT_CELLULAR` transport type (the device should use a cellular network) and `NET_CAPABILITY_INTERNET` (the network should be able to access the internet).
-4. Request a network matching the specifications in `NetworkRequest` and result handling specified by `NetworkCallback` over the `ConnectivityManager` `requestNetwork` method.
-
-The described process can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager.kt#L19).
-
-In order to stop forcing the cellular network and make the client use the system's default network pass `null` to the `ConnectivityManager` `bindProcessToNetwork` method as it is done [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/android/app/src/main/kotlin/org/infobip/infobip_mi_demo_app/NetworkManager.kt#L36).
+### iOS
+iOS has no public API for forcing a request over cellular while Wi-Fi is connected. [`ManualCellularController`](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/shared/src/commonMain/kotlin/com/infobip/napi/network/ManualCellularController.kt) reports that a manual switch is required, and the app asks the user to turn off Wi-Fi and use mobile data before verifying.
 
 ## Initiate the request and follow redirects
 
-**Once the device is on a cellular network**, the client is ready to initiate the verify request and follow the redirects to the network operator and Infobip.
+**Once the device is on a cellular network**, the app sends the verify request. The response contains the token, which is needed for polling, and optionally `deviceRedirectUrl`.
 
-The initial request (`/verify` endpoint) is a simple HTTP request containing the MSISDN that should be verified. It should return a HTTP response with the body JSON object containing the request token (the request token is required to start polling the result, see [Polling the result](#Polling-the-result)) and optionally the redirect URL.
+If there is a redirect URL, [`RedirectFollower`](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/shared/src/commonMain/kotlin/com/infobip/napi/network/RedirectFollower.kt) follows the chain manually rather than relying on the HTTP client:
+* send a GET to the current URL, attaching the cookies collected so far in the chain
+* store any `Set-Cookie` headers from the response
+* if the status is a redirect (3xx), resolve the `Location` header against the current URL and repeat, up to 10 redirects
+* otherwise stop. The chain is successful if the final status is 2xx, or if the final response comes from the backend (same host and port as `backendDomain`, path under `/napi`), because the backend then reports the actual outcome on the result endpoint.
 
-If the redirect URL was provided, make a GET request to that URL. On URL redirection, most of the HTTP client libraries should automatically fill the required headers and follow the redirects (see [API flow diagram](#API-flow-diagram)) out of the box, but in this demonstration it is shown how to do it manually. It can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/lib/api/http_verify_client_android.dart#L83). In pseudo code, this reads - if the given response HTTP status is one of the redirect codes, make a request to the URL stored in the given response's location header, making it accept json content, and filling the cookie header with the cookie header values from the given response; repeat everything with the new response until the response is not a redirect.
+For SMV the chain ends at Infobip. For CAMARA Number Verification it ends on the backend's `/napi/verify/camara-authorize-complete`.
 
-If the `returnUrl` was specified in the initial verify request from enterprise backend, the final redirect will be toward the `returnUrl` URL. If not, the final redirect will go toward Infobip, responding with a JSON body structure defined as:
+## Poll the result
 
-| Key         | Type | Required | Description |
-|-------------| --- | --- | --- |
-| `token`     | string | Yes | Unique request identifier. |
-| `error`     | Error object | No | Information about error occurred. If there is no error this object is omitted. |
+After the redirects, the app returns to the default network and polls `GET /napi/verify/result/{token}` up to 15 times, every 2 seconds (`AppConfig.POLLING_RETRY_LIMIT` and `AppConfig.pollingRetryInterval`). `204` means the result is not available yet. `200` returns `{token, result, errorDescription}`, where `result` is `VALID`, `INVALID` or `ERROR`. Polls that fail in transit or with a `5xx` are retried. A `4xx` stops the polling.
 
-Error object JSON body structure defined as:
+## SIM-based Number Verification
 
-| Key         | Type | Required | Description |
-|-------------| --- | --- | --- |
-| `id`     | integer | Yes | Identifier of the error code (see [the official documentation of Infobip error codes](https://www.infobip.com/docs/essentials/response-status-and-error-codes/#error-codes)). |
-| `name` | string | Yes | Error code name (see [the official documentation of Infobip error codes](https://www.infobip.com/docs/essentials/response-status-and-error-codes/#error-codes)). |
-| `description`     | string | Yes | Information about occurred error. |
+SIM-based Number Verification is Android only: on iOS the app does not show the SIM-based operations. The app does not switch to the cellular network for it, because Android's `CredentialManager` talks to the network operator itself. The sequence is in [`SimBasedRepository`](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/shared/src/commonMain/kotlin/com/infobip/napi/repository/SimBasedRepository.kt), and the platform code in [`AndroidSimCredentialController`](https://github.com/infobip/network-apis/blob/master/number-verification/mobile-application/shared/src/androidMain/kotlin/com/infobip/napi/network/AndroidSimCredentialController.kt).
 
-The described process can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/lib/api/cellular_http_verify_client.dart#4).
+To verify a phone number, the app:
+1. Reads the carrier ID (`TelephonyManager.simCarrierId`) of every active SIM. On Android 10 and later it reads one per active subscription, on Android 9 only the default SIM, and below Android 9 none. Unknown carrier IDs are dropped. With no carrier ID the verification fails before any backend call.
+2. Sends `{carrierIds}` to `POST /napi/sim-based/verify/dcql` and receives `{nonce, carrierId, credentialRequest}`.
+3. Passes `credentialRequest` unchanged to `CredentialManager.getCredential` as a `GetDigitalCredentialOption`. The OS gets a temporary token from the operator over GSMA TS.43, authenticated with the SIM, and returns a `DigitalCredential`.
+4. Takes the `vp_token` from the credential JSON (`data.vp_token`, the first entry of its first value) without reading it. If the JSON has an `error` or `error_description` instead, the verification fails with that error.
+5. Sends `{vpToken, phoneNumber}` to `POST /napi/sim-based/verify` and receives `{verified}`. There is no polling.
 
-## Polling the result
+Get phone number follows the same steps with `POST /napi/sim-based/device-phone-number/dcql` and `POST /napi/sim-based/device-phone-number`, which returns `{phoneNumber}`.
 
-After the verify request and the redirects are completed, the end-user client is ready to start polling the result. Note that the following request does not need to be made over a cellular network.
-
-Here, the end-user client simply checks whether the result has arrived to the enterprise backend by sending a request to `/verify/result/{token}` every `AppConfiguration.pollingRetryIntervalSeconds` seconds. The described process can be found [here](https://github.com/infobip/infobip-silent-mobile-verification-demo/blob/master/demo-client/lib/api/http_verify_client_android.dart#L102). In pseudocode, this reads - for `AppConfiguration.pollingRetryLimit` times, with `AppConfiguration.pollingRetryIntervalSeconds` seconds delay between requests, fetch a result from `/verify/result/{token}` endpoint; if the result is successfully fetched (that's indicated with a HTTP status 200 OK) at any time, return the result.
+For the `CredentialManager` details, see the [SIM-based Number Verification developer guide](https://github.com/infobip/network-apis/blob/master/number-verification-2.0/docs/Developer_guide_for_NV2_Infobip.md).
